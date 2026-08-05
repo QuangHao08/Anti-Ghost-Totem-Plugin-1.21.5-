@@ -1,0 +1,5 @@
+name: AntiTotemGhost
+version: '1.0-SNAPSHOT'
+
+main: hao.oml.antiTotemGhost.AntiTotemGhost
+api-version: '1.21'
